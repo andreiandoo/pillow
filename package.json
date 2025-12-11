@@ -1,0 +1,42 @@
+{
+	"name": "tailpress",
+	"version": "3.4.0",
+	"description": "Boilerplate WordPress theme with Tailwind CSS.",
+	"author": "Jeffrey van Rossum",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/jeffreyvr/tailpress"
+	},
+	"theme_uri": "https://github.com/jeffreyvr/tailpress",
+	"author_uri": "https://vanrossum.dev",
+	"text_domain": "tailpress",
+	"license": "MIT",
+	"scripts": {
+		"dev": "mix",
+		"watch": "mix watch",
+		"watch-poll": "mix watch -- --watch-options-poll=1000",
+		"hot": "mix watch --hot",
+		"production": "mix --production",
+		"sass:animation": "sass --no-source-map resources/scss/animation.scss:public/css/animation.css --style=compressed"
+	},
+	"devDependencies": {
+		"@jeffreyvr/tailwindcss-tailpress": "^2.0.0",
+		"autoprefixer": "^10.4.0",
+		"browser-sync": "^3.0.4",
+		"cross-env": "^6.0.3",
+		"laravel-mix": "^6.0.29",
+		"postcss": "^8.2.10",
+		"postcss-import": "^14.0.0",
+		"postcss-nested": "^5.0.3",
+		"postcss-nested-ancestors": "^3.0.0",
+		"resolve-url-loader": "^5.0.0",
+		"sas": "^3.0.4",
+		"sass": "^1.92.1",
+		"tailwindcss": "^3.4.0"
+	},
+	"dependencies": {
+		"astronomy-engine": "^2.1.19",
+		"flowbite": "^3.1.2",
+		"luxon": "^3.7.2"
+	}
+}
